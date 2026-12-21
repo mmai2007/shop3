@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"mineral_shop","version":"1.0.0","name":"Mineral Shop","environment":"server","entrypoints":{"main":["shop.Shop"]},"depends":{"fabricloader":">=0.15.11","minecraft":"1.20.1","java":">=17","fabric-api":"*"}}
