@@ -16,7 +16,7 @@ jobs:
       - name: Find and Build Fabric Mod
         run: |
           GRADLE=$(find . -name "build.gradle" | head -n 1)
-          gradle -p "$(dirname "$GRADLE")" build
+          gradle -p "$(dirname "$GRADLE")" build --max-workers=1
       - uses: actions/upload-artifact@v4
         with:
           name: fabric-mod-jar
